@@ -1,0 +1,6 @@
+*.bz2
+*.xml
+*.txt
+*.sqlite
+out
+target
